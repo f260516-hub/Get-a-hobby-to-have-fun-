@@ -1,0 +1,136 @@
+// Example program
+#include <iostream>
+#include <string>
+using namespace std;
+int number;
+int categoryboy;
+
+string  skill[100]={"Learn to solve a Rubik's cube", "Learn cardistry (card flourishes)", "Learn basic magic tricks", "Try lockpicking as a puzzle sport", "Learn to juggle three balls", "Learn to spin a pen", "Learn to throw playing cards", "Learn to shuffle cards like a pro", "Learn speed typing", "Try speedcubing blindfolded"};
+
+string brain[100]={"Learn Morse code", "Learn to play chess", "Learn memory palace techniques", "Learn a few phrases in a new language", "Learn basic sign language", "Learn to write with your non-dominant hand", "Learn to read a topographic map", "Learn to use a compass without GPS", "Start journaling your daily thoughts", "Start keeping a dream journal"};
+ 
+string  Art[100]={"Try urban sketching", "Learn calligraphy", "Try origami", "Make origami modular stars", "Try digital illustration", "Start sketching people at cafes", "Try black and white photography", "Try macro photography of bugs and flowers", "Try astronomy photography", "Try astronomy sketching"};
+ 
+string maker[100]={"Try clay sculpting", "Try woodworking with hand tools", "Try pyrography (wood burning)", "Start leathercraft", "Make a mini diorama", "Try embroidery or cross-stitch", "Start painting miniature figures", "Make paper mache art", "Make candles from scratch", "Try soap making"};
+ 
+string DIY[100] ={"Make natural tie-dye shirts", "Start restoring old tools or furniture", "Start restoring old sneakers", "Make a scrapbook of tickets and photos", "Learn basic knot tying", "Learn basic car maintenance", "Learn basic first aid skills", "Start a small herb garden", "Start composting", "Start a mini indoor terrarium"};
+ 
+string outdoor[100]={"Start geocaching", "Try geocaching at night", "Start birdwatching", "Start stargazing with a free app", "Try stargazing with binoculars", "Try fossil hunting", "Try foraging for wild edibles", "Learn to identify local trees and plants", "Try metal detecting", "Try fishing"};
+ 
+string boy[100]={"Try bouldering or rock climbing", "Try archery", "Try disc golf", "Try kayaking or paddleboarding", "Try skateboarding or longboarding", "Try parkour basics", "Try slacklining", "Try kite flying with stunt kites", "Try frisbee freestyle", "Learn to do a handstand"};
+ 
+string FoodKitchen[100]={"Make homemade pizza from scratch", "Make your own hot sauce", "Make your own cold brew coffee", "Make homemade ice cream", "Make your own sourdough bread", "Make your own beef jerky", "Make homemade pasta", "Make your own spicy ramen broth", "Make your own pickled vegetables", "Make your own trail mix"};
+ 
+string music[100]={"Learn to play the harmonica", "Learn to play the ukulele", "Try beatboxing", "Learn to whistle loudly", "Learn to whistle a full song", "Learn to dance one style well", "Try stop-motion animation with your phone", "Start a YouTube or TikTok micro-channel", "Start writing short sci-fi stories", "Start a podcast solo"};
+ 
+string game[100]={"Try basic electronics with a breadboard", "Learn basic coding mods for games", "Learn to beat a video game speedrun", "Try table tennis", "Try bowling", "Learn to skim stones on water", "Learn to fold paper airplanes that fly far", "Start a small aquarium", "Start collecting vintage coins", "Start collecting cool rocks and minerals"};
+ 
+//enter the number
+int enter()
+{
+ cout<<"select any number from 1-100 i will give you some fun thing to try :-)";
+ cin>>number;
+ 
+ while(number>10 || number<1)
+  {
+    cout<<"bro please select any number from 1-10";
+    cin>>number;
+ 
+  }
+  cout<<"lets select a category"<<endl;
+  return 0; 
+}
+//get which category;
+int category()
+{
+
+cout<<"select one of it to have some fun now :-) "<<endl;
+
+cout<<"1 for :Skill Tricks - Cool hands-on tricks like Rubik's cubes, card flourishes, magic, and juggling" << endl;
+
+cout<<"2 for Brain & Mind - Mental challenges like chess, Morse code, memory techniques, and new languages." <<endl;
+
+cout<<"3 Art & Drawing - Visual creativity like sketching, calligraphy, origami, and photography."<<endl;
+
+cout<<"4 Crafting & Maker - Building cool things with your hands like clay, woodworking, leathercraft, and candles."<<endl;
+
+cout<<"5 DIY & Restoring - Practical projects like restoring old gear, knot tying, car basics, and indoor plants."<<endl;
+
+cout<<"6 Outdoor Adventure - Exploring outside with geocaching, stargazing, birdwatching, and fossil hunting."<< endl;
+
+cout<<"7 Action & Sports - Active movement like bouldering, archery, skateboarding, parkour, and slacklining." << endl;
+
+cout<<"8 Food & Kitchen - Making awesome things from scratch like pizza, hot sauce, ramen broth, and ice cream."<<endl;
+
+cout<<"9 Music & Media - Sound and storytelling like ukulele, beatboxing, stop-motion, and short stories."<< endl;
+
+cout<<"10 Games, Tech & Collections - Fun nerdy hobbies like breadboard electronics, speedrunning, game mods, and collecting" << endl;
+
+
+cin>>categoryboy;   
+    
+    return 0;
+}
+//genrate the quest 
+
+
+
+int todayquestfunction()
+
+{
+    
+if(categoryboy==1)
+{
+    cout<<skill[number];
+}
+else if(categoryboy==2)
+{
+    cout<<brain[number];
+}
+
+else if(categoryboy==3)
+{
+    cout<< Art[number];
+}
+else if(categoryboy==4)
+{
+    cout<< maker[number];
+}
+else if(categoryboy==5)
+{
+    cout<<DIY[number];
+}
+else if(categoryboy==6)
+{
+    cout<<outdoor[number];
+}
+else if(categoryboy==7)
+{
+    cout<<boy[number];
+}
+else if(categoryboy==8)
+{
+    cout<<FoodKitchen[number];
+}
+else if(categoryboy==9)
+{
+    cout<<music[number];
+}
+else if(categoryboy==10)
+{
+    cout<<game[number];
+}
+
+    return 0;
+    
+}
+int main()
+{
+  string name;
+  cout << "What is your name? ";
+  getline(cin, name);
+  cout << "Hello, " << name << "!\n";
+  enter();
+  category();
+  todayquestfunction();
+}
